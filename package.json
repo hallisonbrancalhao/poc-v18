@@ -12,7 +12,6 @@
     "@angular/compiler-cli": "~18.2.0",
     "@angular/language-service": "~18.2.0",
     "@eslint/js": "^9.8.0",
-    "@module-federation/enhanced": "0.6.9",
     "@nx/eslint": "20.1.4",
     "@nx/eslint-plugin": "20.1.4",
     "@nx/jest": "20.1.4",
@@ -56,5 +55,9 @@
     "rxjs": "~7.8.0",
     "zone.js": "~0.14.3",
     "@nx/angular": "^20.1.4"
+  },
+  "overrides": {
+    "@module-federation/enhanced": "0.7.7",
+    "webpack": "5.101.3"
   }
 }
